@@ -16,7 +16,7 @@
     "tdl-client-nodejs": "0.26.3"
   },
   "devDependencies": {
-    "nyc": "14.1.1",
+    "nyc": "18.0.0",
     "prettier": "^1.11.1",
     "diveSync": "0.3.0",
     "mocha": "^5.2.0"
